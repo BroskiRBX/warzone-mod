@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "warzone_mod:item/assault_rifle"
+  }
+}

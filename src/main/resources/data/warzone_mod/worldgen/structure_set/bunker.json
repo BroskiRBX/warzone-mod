@@ -1,0 +1,14 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "warzone_mod:structures_enabled" }
+  ],
+  "structures": [
+    { "structure": "warzone_mod:bunker", "weight": 1 }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 36,
+    "separation": 18,
+    "salt": 447281903
+  }
+}
